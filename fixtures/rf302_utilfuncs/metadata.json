@@ -1,12 +1,48 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Gaussian models using formula, polynomial, addition, and product functions.",
   "modified_from_source": true,
+  "nll_scans": [
+    {
+      "data": "model_2Data",
+      "parameters": [
+        "a0"
+      ],
+      "pdf": "model_2",
+      "points": [
+        [
+          -2.5
+        ],
+        [
+          -2.0
+        ],
+        [
+          -1.5
+        ],
+        [
+          -1.0
+        ],
+        [
+          -0.5
+        ]
+      ]
+    }
+  ],
   "notes": [
     "The original tutorial has no data; this fixture samples a representative model."
   ],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "unbinned",
+    "utility_functions"
+  ],
   "source": "ROOT RooFit tutorial rf302_utilfuncs.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf302_utilfuncs",
   "title": "RooFit rf302 utility functions"
 }

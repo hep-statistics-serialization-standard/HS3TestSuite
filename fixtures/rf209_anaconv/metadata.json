@@ -1,13 +1,56 @@
 {
+  "backend_expectations": {
+    "roofit": {
+      "reason": "RooJSONFactoryWSTool import rejects invalid internal convolution names.",
+      "xfail": true
+    }
+  },
+  "conformance": [
+    "basic"
+  ],
   "description": "Decay PDFs with truth and Gaussian resolution models.",
   "modified_from_source": true,
+  "nll_scans": [
+    {
+      "data": "decay_gm1Data",
+      "parameters": [
+        "tau"
+      ],
+      "pdf": "decay_gm1",
+      "points": [
+        [
+          1.0
+        ],
+        [
+          1.3
+        ],
+        [
+          1.548
+        ],
+        [
+          1.8
+        ],
+        [
+          2.1
+        ]
+      ]
+    }
+  ],
   "notes": [
     "The original tutorial has no data; this fixture adds a decay toy dataset.",
     "ROOT 6.41.01 exports invalid internal convolution names for this fixture."
   ],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "analytical_convolution",
+    "resolution_model",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf209_anaconv.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf209_anaconv",
   "title": "RooFit rf209 analytical convolution"
 }

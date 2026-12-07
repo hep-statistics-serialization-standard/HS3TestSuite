@@ -1,10 +1,47 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Two- and three-dimensional composed Gaussian models with toy data.",
   "modified_from_source": false,
+  "nll_scans": [
+    {
+      "data": "modelData",
+      "parameters": [
+        "a0"
+      ],
+      "pdf": "model",
+      "points": [
+        [
+          -5.0
+        ],
+        [
+          -4.0
+        ],
+        [
+          -3.5
+        ],
+        [
+          -3.0
+        ],
+        [
+          -2.0
+        ]
+      ]
+    }
+  ],
   "notes": [],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "generic_expression",
+    "multidimensional",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf309_ndimplot.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf309_ndimplot",
   "title": "RooFit rf309 N-dimensional plotting model"
 }

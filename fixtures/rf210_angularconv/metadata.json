@@ -1,10 +1,47 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Angular FFT convolution in psi and cos(psi).",
   "modified_from_source": false,
+  "nll_scans": [
+    {
+      "data": "MfData",
+      "parameters": [
+        "gbias"
+      ],
+      "pdf": "Mf",
+      "points": [
+        [
+          0.0
+        ],
+        [
+          0.1
+        ],
+        [
+          0.2
+        ],
+        [
+          0.3
+        ],
+        [
+          0.4
+        ]
+      ]
+    }
+  ],
   "notes": [],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "fft_convolution",
+    "generic_expression",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf210_angularconv.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf210_angularconv",
   "title": "RooFit rf210 angular convolution"
 }
