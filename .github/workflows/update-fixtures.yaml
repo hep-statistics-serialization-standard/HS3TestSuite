@@ -5,9 +5,7 @@ on:
 
 jobs:
   determine-jobs:
-    if: |
-      (github.event.action == 'labeled' && github.event.label.name == 'generate fixtures') ||
-      (github.event.action == 'opened' && contains(github.event.pull_request.labels.*.name, 'generate fixtures'))
+    if: github.event.label.name == 'generate fixtures'
     runs-on: ubuntu-24.04
     outputs:
       matrix: ${{ steps.read-metadata.outputs.matrix }}
@@ -40,7 +38,7 @@ jobs:
             -- 'fixtures/*/metadata.json')
 
             echo 'found new metadata.json files:'
-            echo ${hs3_files[@]}
+            echo ${metadata_files[@]}
 
             dirs_from_hs3=$(printf '%s\n' "${hs3_files[@]}" | xargs -n1 dirname | sort -u)
             dirs_from_metadata=$(printf '%s\n' "${metadata_files[@]}" | xargs -n1 dirname | sort -u)

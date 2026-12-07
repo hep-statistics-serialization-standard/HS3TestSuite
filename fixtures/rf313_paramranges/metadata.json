@@ -1,13 +1,50 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Three-dimensional product polynomial model with parameterized ranges and generated data.",
   "modified_from_source": true,
+  "nll_scans": [
+    {
+      "data": "pxyzData",
+      "parameters": [
+        "z0"
+      ],
+      "pdf": "pxyz",
+      "points": [
+        [
+          -0.05
+        ],
+        [
+          0.0
+        ],
+        [
+          0.1
+        ],
+        [
+          0.2
+        ],
+        [
+          0.35
+        ]
+      ]
+    }
+  ],
   "notes": [
     "The original tutorial has no data; this fixture adds a toy dataset.",
     "The parameterized-range integral is not stored because ROOT 6.41.01 segfaults on import."
   ],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "parameterized_ranges",
+    "product_pdf",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf313_paramranges.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf313_paramranges",
   "title": "RooFit rf313 parameterized ranges"
 }
