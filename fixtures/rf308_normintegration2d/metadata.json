@@ -33,7 +33,7 @@
   "notes": [
     "The original tutorial has no data; this fixture adds a toy dataset."
   ],
-  "reference_backend": "roofit 6.41.01",
+  "reference_backend": "ghcr.io/hep-statistics-serialization-standard/hs3testsuite-roofit:v6-42-00",
   "schema_version": 1,
   "semantic": [
     "cdf",
