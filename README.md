@@ -47,6 +47,18 @@ which validates your HS3 file and opens the pull request for you. To do it by ha
 What each scan checks, and the comparison rules, are documented in
 `HS3TestSuiteCode`.
 
+## Versions
+
+A fixture set belongs to one HS3 version, the `hs3_version` its `hs3.json`
+files declare:
+
+- `master` holds the fixtures for the current HS3 version, 0.3.
+- A branch `hs3-<version>`, such as `hs3-0.2`, holds the fixtures for an
+  earlier HS3 version and only receives fixes.
+- A tag `hs3-<version>-r<n>`, such as `hs3-0.2-r1`, is one fixed revision of
+  such a set and never moves. Pin a tag to get reproducible results; follow
+  the branch to get fixes.
+
 ## License
 
 All fixtures in this repository are released under the [MIT License](LICENSE).

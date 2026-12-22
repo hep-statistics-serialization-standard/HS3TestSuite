@@ -30,8 +30,10 @@
       ]
     }
   ],
-  "notes": [],
-  "reference_backend": "roofit 6.41.01",
+  "notes": [
+    "Provenance: exported from the RooFit tutorial with ROOT 6.41.01 (HS3 0.2), then upconverted to HS3 0.3 by importing and re-exporting with ROOT 6.42.00."
+  ],
+  "reference_backend": "ghcr.io/hep-statistics-serialization-standard/hs3testsuite-roofit:v6-42-00",
   "schema_version": 1,
   "semantic": [
     "mixture",

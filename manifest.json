@@ -27,8 +27,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "a9804c2ebd3485c9ec07bc462f00a2cc99d92eef67e5e622c176d748778e7254",
-        "sha256": "1e7d0156140f453645dc4e9f6f2ce8d28335012e04d02a9e19ebf16bdba77378"
+        "canonical_sha256": "6fc0089a36cd3ef4d2642119c89b9e153667c9ee66dce50bbf8a6b57ae8c25d6",
+        "sha256": "a68f3f6af0b5b26440f2f7ef01e0922ad8b94e64b316124e4a922def59d7a7bc"
       },
       "path": "fixtures/rf101_basics",
       "tags": [
@@ -66,8 +66,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "a4c93fcbc3b25424b5f1070b470b2e25c16ee089efd5dd22ab69327e63330d7c",
-        "sha256": "1cfda0fd9abc19e91288c6be26f6df49358001cd1e53ce5098938f35900a3423"
+        "canonical_sha256": "9fe54e2eda62d4579ae6b3866b3535d48afe4acbb7f358b6527d62d7bc407530",
+        "sha256": "3227412b4ecb6d215e600360e0a7352a90b76b39adb4ad9a53601f8a0e51bca4"
       },
       "path": "fixtures/rf103_interprfuncs",
       "tags": [
@@ -105,8 +105,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "7b2f00fad6ffac62aba155aa65e20f1740d5cdaa18893e8c1bd16a5df013e80f",
-        "sha256": "7b2f00fad6ffac62aba155aa65e20f1740d5cdaa18893e8c1bd16a5df013e80f"
+        "canonical_sha256": "89d8e5c011b0e7f81c9c97c9e6db5e91a6bfecb5b01a6c76a9f68e0396e5285c",
+        "sha256": "89d8e5c011b0e7f81c9c97c9e6db5e91a6bfecb5b01a6c76a9f68e0396e5285c"
       },
       "path": "fixtures/rf110_normintegration",
       "tags": [
@@ -143,8 +143,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "c9d661e22952eac3deb9517322747016f8056ef57c8d559f95bb0591e68b98e6",
-        "sha256": "28c451f49d65ab1977a44a2e41c05828437332e12334bb674c0d956953b74fb3"
+        "canonical_sha256": "5cd1331322473f9b6bd1d817755fe6a7e57d21a2c5b7d1900158927d5f110b8c",
+        "sha256": "11abda4a0cb9076703973cb8be667df8a00970db70dfeedfb7b46c071b549333"
       },
       "path": "fixtures/rf111_derivatives",
       "tags": [
@@ -182,8 +182,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "360ce14c5ec644c6ecee02d3181e2eb85ab7dbb860d1cbf992bfdd2953df06b6",
-        "sha256": "360ce14c5ec644c6ecee02d3181e2eb85ab7dbb860d1cbf992bfdd2953df06b6"
+        "canonical_sha256": "933df2d9d5f64e34eb70ef98f4d9ed2ef7325178af41297c95028e1fa3169e64",
+        "sha256": "933df2d9d5f64e34eb70ef98f4d9ed2ef7325178af41297c95028e1fa3169e64"
       },
       "path": "fixtures/rf203_ranges",
       "tags": [
@@ -217,15 +217,15 @@
           "chebychev_dist",
           "exponential_dist",
           "gaussian_dist",
-          "generic_function",
+          "generic",
           "mixture_dist",
           "product_domain",
           "unbinned"
         ]
       },
       "hashes": {
-        "canonical_sha256": "4bbc1c728018c30eb9688730b847a3a372d5099c4465f0961a20ad45269a1f21",
-        "sha256": "82563f35b9a022d05a358cea1ea8eca3a4e909b3a04827c3b6e1888e6172d6a5"
+        "canonical_sha256": "8fd461128617e73e2d0d1d66c6523aac9838379e8bf1cace1b5e2e82a4d09b7c",
+        "sha256": "2370cbfc4f945cb99441aeafcdb9726b0687e00049d83c569ed9502cdd9e9360"
       },
       "path": "fixtures/rf207_comptools",
       "tags": [
@@ -262,8 +262,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "097a76b8a6f226621cdefc3f9d583501deb00a8513bd8e42b424c411003ec158",
-        "sha256": "79d71f217ac6ae8180e34a86e7ab55709a958dc78805f6fe1996d936cdd130af"
+        "canonical_sha256": "227f38ca9117fafe1a6efcf116b541abd355d7310df2d21d117bf00fbfc03cc4",
+        "sha256": "84e3326e688b2a80ca1fdb99a31be2059ac0c268ef9601c90da16441644634c0"
       },
       "path": "fixtures/rf208_convolution_fft3",
       "tags": [
@@ -272,15 +272,10 @@
       "test_id": "rf208_convolution_fft3"
     },
     {
-      "backend_expectations": {
-        "roofit": {
-          "reason": "RooJSONFactoryWSTool import rejects invalid internal convolution names.",
-          "xfail": true
-        }
-      },
       "checks": [
         "static_integrity",
-        "structure_import"
+        "structure_import",
+        "twice_delta_nll_scan"
       ],
       "conformance": [
         "basic"
@@ -290,6 +285,7 @@
           "data",
           "distributions",
           "domains",
+          "functions",
           "parameter_points"
         ],
         "semantic": [
@@ -299,7 +295,7 @@
         ],
         "types": [
           "decay_dist",
-          "gauss_resolution_model",
+          "gauss_model_function",
           "mixture_model",
           "product_domain",
           "truth_model_function",
@@ -307,8 +303,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "1426ade0d19f4122e665a83bdd92849df49b91c0fa3b12f065bc209223397e22",
-        "sha256": "c328ea4e636468f46ea1f54f530968772a5ed532c00ac8c2cfd37f3b31d22ec0"
+        "canonical_sha256": "4f5c870bfc612cd8dbbcdbf4a6ab8ef1db8363ceac29c3130a6b5de0e77d09d2",
+        "sha256": "7830b01d8b561230417ca877bf5786d3103bcf3324da9aaa3c32dc423a9ffa35"
       },
       "path": "fixtures/rf209_anaconv",
       "tags": [
@@ -348,8 +344,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "fe7733f2bd0c8d64a905b4a1b09033183e18e2f3b2ed2573271a4e8dac4301d6",
-        "sha256": "fe7733f2bd0c8d64a905b4a1b09033183e18e2f3b2ed2573271a4e8dac4301d6"
+        "canonical_sha256": "131057d551d0ec36c3c210c1c09fef6e66bf26cc1ebd648afd7f6f0ecfae2df3",
+        "sha256": "131057d551d0ec36c3c210c1c09fef6e66bf26cc1ebd648afd7f6f0ecfae2df3"
       },
       "path": "fixtures/rf210_angularconv",
       "tags": [
@@ -386,8 +382,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "faf09498791a8501d2f1e6697af2e6a4ddc813daea86450a713cde475ba83691",
-        "sha256": "3a72dae1dc403ef40d73d020ab6cc0975251bc0103ffccf8412adeb502ed711d"
+        "canonical_sha256": "60121fd6e236be5dbad9f7d15edfc1e265f2f39385aca7e63f4072579a363a38",
+        "sha256": "0cf73137d9d04cfd9028e30aaa91102184fe2a4607b24eee7852406f62525604"
       },
       "path": "fixtures/rf301_composition",
       "tags": [
@@ -427,8 +423,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "40faccb931bf2f2fd52657394f7f2c078df0a7f795b834a4e3c5b10b9a5afec0",
-        "sha256": "3cabafe5653bd52e19ac2b95fcab2c1f0333685840acff5cc8a1cea55e125cb1"
+        "canonical_sha256": "f9639300265855d4a2a50b4f3be11f628367488a789c2b8b283ac16b000b1808",
+        "sha256": "8d9ad3f8ecc4cd7a747017b2319185eff45ade2814bb260193e61e5ef709c952"
       },
       "path": "fixtures/rf302_utilfuncs",
       "tags": [
@@ -465,8 +461,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "0778d49d556f816bac76ab677f0b6c38b1667975389b6aa9386e6ba95155c4bd",
-        "sha256": "70599b464361e9f167a9c7d35d5e04669c2bb7c6f770faaa627335c2b1ca1822"
+        "canonical_sha256": "b367c9b060290781d6680b94778f6832b85ba03e3da137f4318f74d844d4d7c2",
+        "sha256": "c47187b60dddb92d4b684852f3c912b9dabb34fb3564909ae06353a8c13a6522"
       },
       "path": "fixtures/rf303_conditional",
       "tags": [
@@ -502,8 +498,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "235dd17f68d9e8875ecee5daa5e37a183302e503f5fe3527ca938f2e316783cb",
-        "sha256": "e35341102c5f30a18bb355347edb99a05bf7502bfbe2281a291c769f82c13019"
+        "canonical_sha256": "368eda08dca4254b1ea3d13c8f4ffe3e66f5b6a2bc1149a97bb7c3418c2b96c9",
+        "sha256": "e54969090bd072d206bd1790bbfc188882e791a73b10c506b7ed88757ca22fdc"
       },
       "path": "fixtures/rf304_uncorrprod",
       "tags": [
@@ -542,8 +538,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "a4fd9f8480c2d9fb0aafc49fae58d8536baeda45f48d607fc7c411f1dbe4b5c8",
-        "sha256": "a4fd9f8480c2d9fb0aafc49fae58d8536baeda45f48d607fc7c411f1dbe4b5c8"
+        "canonical_sha256": "398a09791bad4de3de5d28596a5bfd5bbe27e46fce51fc73cc68976c275610e1",
+        "sha256": "398a09791bad4de3de5d28596a5bfd5bbe27e46fce51fc73cc68976c275610e1"
       },
       "path": "fixtures/rf305_condcorrprod",
       "tags": [
@@ -583,8 +579,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "183e777098883cff1959587e1c8bdb568a39d53208ee0873a18ebd387915dbb1",
-        "sha256": "9806df69845b23660140262a8632ae0c106be97a7fec5e21dd8f1f8ba8cf494a"
+        "canonical_sha256": "584269730ced110f94421f7d9ac66907d553afb960ce46018c249196f60a435e",
+        "sha256": "3cbf44b9a7f471dd01671bab6090c2a3b2a228d85baee5be6ccaf538844bd74a"
       },
       "path": "fixtures/rf308_normintegration2d",
       "tags": [
@@ -623,8 +619,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "3501614811a472f22163011b8b876fbbda764901529db3dc5bc616c0f27af545",
-        "sha256": "31784016b358bf51a796ad7bcd4c764644698c5cf90fef4081e171fe6bc18a65"
+        "canonical_sha256": "54208ff4c16049a8b9280fd2479a0cef7a2ad7fd30fb107f464ccc86af2825d4",
+        "sha256": "4f21e33ad36e1cac91c9688c0ab3a183a0cab895f56cdfb358c2bb57a1d6c78d"
       },
       "path": "fixtures/rf309_ndimplot",
       "tags": [
@@ -664,8 +660,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "455e1bc9fc95f9f2fd63b1be10bef6bd5f8d752a09f301b5151233fda5fddd7b",
-        "sha256": "e451dcbdf77a8528ebe4c1f4f82da5cf489ceed363e206d2ba3de7279e9a6eb8"
+        "canonical_sha256": "73447b9fa4b21339e7b3c49339f052acfffc5632fd6aba17598a47eca24243b5",
+        "sha256": "76608c6fc07deb14de8d73344ba98555fc9ca3440871936c5124895648ccb8ea"
       },
       "path": "fixtures/rf311_rangeplot",
       "tags": [
@@ -702,8 +698,8 @@
         ]
       },
       "hashes": {
-        "canonical_sha256": "b79b412a023409a0b6fc47d6c547638615075533de1297ed7bee780a266492f9",
-        "sha256": "5e49ab4aaab56d93c3999db7c4a432f6ee7cd0390e4c7650573c099e586c18e3"
+        "canonical_sha256": "45185637c11f41cb6837d799fa295079fa1d9e506d48338dd4ba4aedc8d106b0",
+        "sha256": "920367bd2ed2fd8f4ba95836a8c5e7b5bf332b399ad3afd97c0e7bba5aa6138b"
       },
       "path": "fixtures/rf313_paramranges",
       "tags": [
@@ -736,14 +732,13 @@
           "efficiency_product_pdf_dist",
           "exponential_dist",
           "generic",
-          "generic_function",
           "product_domain",
           "unbinned"
         ]
       },
       "hashes": {
-        "canonical_sha256": "60e4a96062b2984c4207d37676ede7dda09ac6a9e2c7c259a839ff2925796a45",
-        "sha256": "ae094a1fcb01aa7d9f384e170200a94d7f4eae4807371237210b75dcc14ae22a"
+        "canonical_sha256": "7107f1a9a9303506df3a4039bbb0ac156624c2700a1295408e6e8879ef3d2d83",
+        "sha256": "13b3962cf3c6048acd2ea12f04188f3335cc8762319f6e41a2e485ad3b7faf18"
       },
       "path": "fixtures/rf703_effpdfprod",
       "tags": [

@@ -11,21 +11,69 @@
         "data": [
           "decay_gm1Data"
         ],
-        "functions": [],
+        "functions": [
+          "gm1",
+          "gm2",
+          "tm"
+        ],
         "pdfs": [
           "decay_gm1",
           "decay_gmsum",
           "decay_tm",
-          "gm1",
-          "gm1_conv_exp(-@0/@1)_dt_tau_[decay_gm1]",
-          "gm1_conv_exp(-@0/@1)_dt_tau_[decay_gmsum]",
-          "gm2",
-          "gm2_conv_exp(-@0/@1)_dt_tau_[decay_gmsum]",
-          "gmsum",
-          "gmsum_conv_exp(-@0/@1)_dt_tau_[decay_gmsum]",
-          "tm",
-          "tm_conv_exp(-@0/@1)_dt_tau_[decay_tm]"
+          "gmsum"
         ]
+      }
+    },
+    {
+      "comparison": {
+        "rule": "|evaluated - expected| <= atol + rtol * |expected|",
+        "type": "pointwise_comp"
+      },
+      "expected": [
+        324.04183772159377,
+        56.05592091122344,
+        0.0,
+        21.39410073158797,
+        100.43484866488143
+      ],
+      "id": "twice_delta_nll_scan",
+      "kind": "twice_delta_nll_scan",
+      "reference_point": {
+        "bias1": 0.0,
+        "bias2": 0.0,
+        "dt": 0.0,
+        "gm1frac": 0.5,
+        "sigma1": 1.0,
+        "sigma2": 5.0,
+        "tau": 1.548
+      },
+      "scan_parameters": [
+        "tau"
+      ],
+      "scan_points": [
+        [
+          1.0
+        ],
+        [
+          1.3
+        ],
+        [
+          1.548
+        ],
+        [
+          1.8
+        ],
+        [
+          2.1
+        ]
+      ],
+      "target": {
+        "data": "decay_gm1Data",
+        "pdf": "decay_gm1"
+      },
+      "tolerance": {
+        "atol": 1e-07,
+        "rtol": 1e-08
       }
     }
   ],
