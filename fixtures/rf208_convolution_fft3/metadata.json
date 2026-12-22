@@ -1,10 +1,46 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Landau convolved with a Gaussian using RooFFTConvPdf.",
   "modified_from_source": false,
+  "nll_scans": [
+    {
+      "data": "lxgData",
+      "parameters": [
+        "ml"
+      ],
+      "pdf": "lxg",
+      "points": [
+        [
+          3.0
+        ],
+        [
+          4.0
+        ],
+        [
+          5.0
+        ],
+        [
+          6.0
+        ],
+        [
+          7.0
+        ]
+      ]
+    }
+  ],
   "notes": [],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "fft_convolution",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf208_convolution_fft3.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf208_convolution_fft3",
   "title": "RooFit rf208 FFT convolution"
 }

@@ -1,12 +1,48 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Gaussian with derivative functions and generated data for scans.",
   "modified_from_source": true,
+  "nll_scans": [
+    {
+      "data": "gaussData",
+      "parameters": [
+        "mean"
+      ],
+      "pdf": "gauss",
+      "points": [
+        [
+          -1.0
+        ],
+        [
+          0.0
+        ],
+        [
+          1.0
+        ],
+        [
+          2.0
+        ],
+        [
+          3.0
+        ]
+      ]
+    }
+  ],
   "notes": [
     "The original tutorial has no data; this fixture adds a toy dataset."
   ],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "derivative",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf111_derivatives.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf111_derivatives",
   "title": "RooFit rf111 derivatives"
 }

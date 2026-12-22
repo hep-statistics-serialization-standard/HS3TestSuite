@@ -1,10 +1,48 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Three-dimensional signal/background mixture with named ranges.",
   "modified_from_source": false,
+  "nll_scans": [
+    {
+      "data": "modelData",
+      "parameters": [
+        "fsig"
+      ],
+      "pdf": "model",
+      "points": [
+        [
+          0.0
+        ],
+        [
+          0.05
+        ],
+        [
+          0.1
+        ],
+        [
+          0.2
+        ],
+        [
+          0.3
+        ]
+      ]
+    }
+  ],
   "notes": [],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "mixture",
+    "multidimensional",
+    "ranges",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf311_rangeplot.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf311_rangeplot",
   "title": "RooFit rf311 range plotting model"
 }

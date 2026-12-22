@@ -1,10 +1,47 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Conditional product model with y-dependent Gaussian mean.",
   "modified_from_source": false,
+  "nll_scans": [
+    {
+      "data": "modelData",
+      "parameters": [
+        "a0"
+      ],
+      "pdf": "model",
+      "points": [
+        [
+          -1.5
+        ],
+        [
+          -1.0
+        ],
+        [
+          -0.5
+        ],
+        [
+          0.0
+        ],
+        [
+          0.5
+        ]
+      ]
+    }
+  ],
   "notes": [],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "conditional",
+    "product_pdf",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf305_condcorrprod.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf305_condcorrprod",
   "title": "RooFit rf305 conditional correlated product"
 }

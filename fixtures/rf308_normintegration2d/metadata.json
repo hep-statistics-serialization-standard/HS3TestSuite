@@ -1,12 +1,50 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Two-dimensional Gaussian product with integral and CDF objects plus data.",
   "modified_from_source": true,
+  "nll_scans": [
+    {
+      "data": "gxyData",
+      "parameters": [
+        "meanx"
+      ],
+      "pdf": "gxy",
+      "points": [
+        [
+          -4.0
+        ],
+        [
+          -3.0
+        ],
+        [
+          -2.0
+        ],
+        [
+          -1.0
+        ],
+        [
+          0.0
+        ]
+      ]
+    }
+  ],
   "notes": [
     "The original tutorial has no data; this fixture adds a toy dataset."
   ],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "cdf",
+    "integral",
+    "product_pdf",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf308_normintegration2d.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf308_normintegration2d",
   "title": "RooFit rf308 two-dimensional integration"
 }

@@ -1,10 +1,46 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Two-dimensional product of independent Gaussian PDFs.",
   "modified_from_source": false,
+  "nll_scans": [
+    {
+      "data": "gaussxyData",
+      "parameters": [
+        "mean1"
+      ],
+      "pdf": "gaussxy",
+      "points": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ],
+        [
+          2.0
+        ],
+        [
+          3.0
+        ],
+        [
+          4.0
+        ]
+      ]
+    }
+  ],
   "notes": [],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "product_pdf",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf304_uncorrprod.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf304_uncorrprod",
   "title": "RooFit rf304 uncorrelated product"
 }

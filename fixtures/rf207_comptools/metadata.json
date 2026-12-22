@@ -1,12 +1,49 @@
 {
+  "conformance": [
+    "basic"
+  ],
   "description": "Composite signal/background model with customized component clone.",
   "modified_from_source": true,
+  "nll_scans": [
+    {
+      "data": "data",
+      "parameters": [
+        "bkgfrac"
+      ],
+      "pdf": "model",
+      "points": [
+        [
+          0.2
+        ],
+        [
+          0.35
+        ],
+        [
+          0.5
+        ],
+        [
+          0.65
+        ],
+        [
+          0.8
+        ]
+      ]
+    }
+  ],
   "notes": [
     "The original tutorial stored an empty dataset; this fixture samples the model."
   ],
   "reference_backend": "roofit 6.41.01",
   "schema_version": 1,
+  "semantic": [
+    "composition",
+    "customizer",
+    "unbinned"
+  ],
   "source": "ROOT RooFit tutorial rf207_comptools.py",
+  "tags": [
+    "roofit_tutorial"
+  ],
   "test_id": "rf207_comptools",
   "title": "RooFit rf207 component tools"
 }
