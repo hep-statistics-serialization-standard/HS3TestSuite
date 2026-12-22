@@ -32,7 +32,8 @@
   ],
   "notes": [
     "The original tutorial has no data; this fixture adds a decay toy dataset.",
-    "ROOT exports internal convolution entries with invalid names for this model; they are removed here, the importer rebuilds them."
+    "Provenance: exported from the RooFit tutorial with ROOT 6.41.01 (HS3 0.2), then upconverted to HS3 0.3 by importing and re-exporting with ROOT 6.42.00.",
+    "Before the upconversion, five internal convolution entries with invalid HS3 names (e.g. 'gm1_conv_exp(-@0/@1)_dt_tau_[decay_gm1]') were removed by hand from the 6.41.01 export; ROOT rebuilds these objects on import."
   ],
   "reference_backend": "ghcr.io/hep-statistics-serialization-standard/hs3testsuite-roofit:v6-42-00",
   "schema_version": 1,
